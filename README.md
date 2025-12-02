@@ -1,16 +1,48 @@
-# React + Vite
+# 🆚 양자택일 커뮤니티 서비스 Hmmm..
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> **갈팡질팡 고민되는 양자택일, Hmmm.. 에서 함께 고민하자!**
 
-Currently, two official plugins are available:
+- _오늘 저녁으로 치킨? 피자?_ **사소한 질문**부터, <br>
+- _100% 확률로 10억 받기 vs 50% 확률로 20억 받기_ 흥미진진한 **밸런스 게임**, <br>
+- _제가 개발자를 꿈꾸고 있는데요... 어떤 방향성이 좋을까요?_ **진지한 고민**까지! <br>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+둘 중 하나를 골라야 하는 어떤 질문이라도 전부 대환영! <br>
+서로의 생각을 자유롭게 나눌 수 있는 양자택일 커뮤니티 서비스입니다 👋
 
-## React Compiler
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/1b338015-e590-4271-8154-244a73570810" />
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+▲ 프로젝트 메인 로고
 
-## Expanding the ESLint configuration
+<br>
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🔨 기술 스택
+**Frontend** <br>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black">
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white">
+
+**Backend** <br>
+<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white">
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
+<img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white">
+
+
+**Database / Infra**  <br>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+
+**Tools** <br>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black">
+
+<br>
+
+## 🙋🏻‍♀️ 참여 인원
+FE/BE 모두 한 명이 담당하여 진행한 개인 프로젝트입니다.
+| 유지연 |
+|:---:|
+| <img src="https://github.com/user-attachments/assets/705cb654-b61d-4853-8075-f70710a38e72" width="180" /> |
+| <a href="https://github.com/jiyeonyooo" target="_blank">@jiyeonyooo</a> |
+<br>
